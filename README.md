@@ -8,13 +8,19 @@ Watch a training run from your SSH terminal. **tbterm** reads TensorBoard event 
 
 ## Run it over SSH
 
-On the training server, install from a checkout using Python 3.10 or later. Replace `/path/to/runs` with a run directory or the parent of several runs.
+On the training server, install [tbterm from PyPI](https://pypi.org/project/tbterm/) using Python 3.10 or later. Replace `/path/to/runs` with a run directory or the parent of several runs.
 
 ```sh
-git clone https://github.com/eegdude/tb_.git
-cd tb_
-python -m pip install .
+python -m pip install tbterm
 tbterm --logdir /path/to/runs
+```
+
+To install from source, clone the repository and install from the checkout.
+
+```sh
+git clone https://github.com/eegdude/tbterm.git
+cd tbterm
+python -m pip install .
 ```
 
 If you already have the wheel, install it with `python -m pip install ./tbterm-0.5.0-py3-none-any.whl`.
