@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tbterm"
+version = "0.5.0"
+description = "A live terminal viewer for TensorBoard scalar metrics"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "platformdirs>=3.6,<5",
+    "tensorboard>=2.15,<3",
+    "textual>=6,<9",
+]
+
+[project.scripts]
+tbterm = "tbterm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
